@@ -1,0 +1,10 @@
+embeddings:
+  scFoundation:
+    path: /data/zilong/sirius/scFoundation/data/GSE243013/scFoundation_embed
+    dim: 3072
+  tabula:
+    path: /data/zilong/sirius/tabula/data/GSE243013/cell_embed
+    dim: 192
+  scPRINT:
+    path: /data/zilong/sirius/scPRINT/data/main/NSCLC
+    dim: 512
